@@ -5,6 +5,8 @@ Source macros use the `LF_` prefix.
 
 idk why but i dont need luau obfuscator anymore.
 
+⚠️ this project was made with ChatGPT, Claude and Gemini.
+
 - [Build and usage](#usage)
 - [CLI options](#options)
 - [VM and constants](#architecture)
